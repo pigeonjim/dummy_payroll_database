@@ -55,6 +55,8 @@ https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/liv
 
 I downloaded postcode data from
 https://open-geography-portalx-ons.hub.arcgis.com/datasets/295e076b89b542e497e05632706ab429/about
+and
+https://www.nrscotland.gov.uk/publications/scottish-postcode-directory-2025/
 The data size was too large so I have taken a sample and edited it down using PANDAs to fit my purpose
 
 -- If you dont want to use the generator there is a set of fake data in CSV files that you can \copy into your database. These are located in the folder called

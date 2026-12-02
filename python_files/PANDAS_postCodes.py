@@ -1,5 +1,6 @@
 import pandas as pd
 ####Data for england and wales####
+#this data is from https://open-geography-portalx-ons.hub.arcgis.com/datasets/295e076b89b542e497e05632706ab429/about 
 op_df = pd.read_csv("/home/james/Downloads/postcodeData/ONSPD_AUG_2025/Data/ONSPD_AUG_2025_UK.csv",usecols=["pcd8", "cty25cd", "bua24cd", "doterm","lad25cd","parncp25cd"])
 #Filter out any out of date postcode
 op_df = op_df[op_df["doterm"].isna()]
