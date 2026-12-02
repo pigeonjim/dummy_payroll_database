@@ -50,7 +50,12 @@ EE age check is done in the data generator so there is no constraint on the db f
 
 Tax years are written as a year but in reality this would be the start year for example 2026 would mean 26/27 or 06/04/26-05/04/27
 
+The forename data list was download from here
+https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata
 
+I downloaded postcode data from
+https://open-geography-portalx-ons.hub.arcgis.com/datasets/295e076b89b542e497e05632706ab429/about
+The data size was too large so I have taken a sample and edited it down using PANDAs to fit my purpose
 
 -- If you dont want to use the generator there is a set of fake data in CSV files that you can \copy into your database. These are located in the folder called
     Sample data to import. The data for frequency, payment_config and deduction_config are also in there in CSV.

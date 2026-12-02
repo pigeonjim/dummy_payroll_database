@@ -1,3 +1,4 @@
 # Python caches and compiled files
 __pycache__/
 *.pyc
+Miniforge3-Linux-x86_64.sh

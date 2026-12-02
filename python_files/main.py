@@ -34,7 +34,7 @@ class main:
         while True:
             if not self.db_checking(db_logins):
                 break
-
+            #ask end user no ers and no ees
 app = main
 app.main_app()
 #main application
