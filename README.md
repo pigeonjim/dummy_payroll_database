@@ -57,7 +57,7 @@ I downloaded postcode data from
 https://open-geography-portalx-ons.hub.arcgis.com/datasets/295e076b89b542e497e05632706ab429/about
 and
 https://www.nrscotland.gov.uk/publications/scottish-postcode-directory-2025/
-The data size was too large so I have taken a sample and edited it down using PANDAs to fit my purpose
+The data sets are large and several files needed joined. I have does and taken a sample set using PANDAs code. which is in the file PANDAS_postCodes.py
 
 -- If you dont want to use the generator there is a set of fake data in CSV files that you can \copy into your database. These are located in the folder called
     Sample data to import. The data for frequency, payment_config and deduction_config are also in there in CSV.
