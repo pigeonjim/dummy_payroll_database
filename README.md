@@ -59,5 +59,10 @@ and
 https://www.nrscotland.gov.uk/publications/scottish-postcode-directory-2025/
 The data sets are large and several files needed joined. I have does and taken a sample set using PANDAs code. which is in the file PANDAS_postCodes.py
 
+Forename data is from
+https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata
+Surname data is from
+https://one-name.org/modern-british-surnames/statistics/top-surnames/england-wales/top-500-names/
+
 -- If you dont want to use the generator there is a set of fake data in CSV files that you can \copy into your database. These are located in the folder called
     Sample data to import. The data for frequency, payment_config and deduction_config are also in there in CSV.
